@@ -124,8 +124,20 @@ kubectl delete pvc,secret studio-libredb-studio
 
 ### Upgrading an install that was on 0.17.0
 
-This chart's pinned version moves from 0.17.0 to 1.3.0, so the upgrade crosses
-0.18.0 and picks up its upgrade notes:
+This chart's pinned version moves from 0.17.0 to 2.9.0, so the upgrade crosses
+four releases that ask something of you. Read these before you run it.
+
+**Back up the data first.** From 2.0.0 the first save rewrites the stored
+credentials in an envelope that 0.17.0 cannot read, so going back needs a copy
+taken before the upgrade.
+
+**Keep `JWT_SECRET` as it is.** From 2.8.0 it also opens the saved database
+passwords, so a new value leaves them unreadable. To stay free to change it, set
+a `STORAGE_ENCRYPTION_KEY` of at least 32 characters before the first start of
+the new version and keep that one instead. Do not add that key to a store you
+already have.
+
+From 0.18.0:
 
 - Every local user is signed out once.
 - MCP tokens issued before 0.18.0 stop working and have to be recreated.
@@ -133,8 +145,14 @@ This chart's pinned version moves from 0.17.0 to 1.3.0, so the upgrade crosses
   `auth.existingSecret` afterwards does not change the password; set
   `ADMIN_PASSWORD_RESET=true` for that.
 
-It also crosses 1.3.0's own note: an OPC UA seed connection must declare
-`agentReadRoots`, or agents and MCP stop reading it.
+From 1.3.0: an OPC UA seed connection must declare `agentReadRoots`, or agents
+and MCP stop reading it.
+
+From 2.9.0 the server sizes its heap from the container's memory rather than
+carrying a fixed one: half of the limit, up to 2 GiB. With this chart's default
+`resources.limits.memory` of `512Mi` that leaves a heap limit of 280Mi, measured
+on 2.9.0 in a `512Mi` container, where the server settled at about 175Mi and
+answered `/api/db/health` 2 seconds after start. Raise the limit to give it more.
 
 ---
 
