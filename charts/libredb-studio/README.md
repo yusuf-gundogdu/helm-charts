@@ -47,7 +47,7 @@ kubectl get secret studio-libredb-studio -o jsonpath='{.data.ADMIN_PASSWORD}' | 
 
 | Key | Default | Description |
 |---|---|---|
-| `version` | `1.3.0` | LibreDB Studio release, the tag of `ghcr.io/libredb/libredb-studio`. |
+| `version` | `2.9.0` | LibreDB Studio release, the tag of `ghcr.io/libredb/libredb-studio`. |
 | `service.type` | `ClusterIP` | Kubernetes Service type: `ClusterIP`, `NodePort` or `LoadBalancer`. |
 | `service.port` | `80` | Service port. |
 | `auth.adminEmail` | `admin@libredb.org` | Email the admin signs in with. |
@@ -124,7 +124,7 @@ kubectl delete pvc,secret studio-libredb-studio
 
 ### Upgrading an install that was on 0.17.0
 
-This chart's pinned version moves from 0.17.0 to 1.3.0, so the upgrade crosses
+This chart's pinned version moves from 0.17.0 to 2.9.0, so the upgrade crosses
 0.18.0 and picks up its upgrade notes:
 
 - Every local user is signed out once.
@@ -133,8 +133,15 @@ This chart's pinned version moves from 0.17.0 to 1.3.0, so the upgrade crosses
   `auth.existingSecret` afterwards does not change the password; set
   `ADMIN_PASSWORD_RESET=true` for that.
 
-It also crosses 1.3.0's own note: an OPC UA seed connection must declare
-`agentReadRoots`, or agents and MCP stop reading it.
+It also crosses the notes of later releases:
+
+- Back up the volume first. From 2.0.0 on, saved passwords are stored in a form
+  that earlier versions cannot read, so going back needs that backup.
+- A connection that names no TLS mode is opened with a verified certificate
+  wherever the engine offers it, and a SQL Server connection without encryption
+  needs the mode `disable`.
+- An OPC UA seed connection must declare `agentReadRoots`, or agents and MCP
+  stop reading it.
 
 ---
 
