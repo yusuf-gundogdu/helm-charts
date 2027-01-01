@@ -65,6 +65,10 @@ const CHART_DISPLAY = {
     name: "LibreDB Studio",
     description: "Web-based SQL IDE for PostgreSQL, MySQL, MongoDB, Redis and other databases",
   },
+  listmonk: {
+    name: "listmonk",
+    description: "Self-hosted newsletter and mailing list manager",
+  },
   litellm: {
     name: "LiteLLM",
     description: "One OpenAI-compatible proxy in front of every LLM provider",
@@ -76,6 +80,14 @@ const CHART_DISPLAY = {
   mariadb: {
     name: "MariaDB",
     description: "The open source relational database",
+  },
+  "mariadb-duckdb": {
+    name: "MariaDB DuckDB",
+    description: "MariaDB with the DuckDB engine for fast analytics next to your app data",
+  },
+  "mariadb-vector": {
+    name: "MariaDB Vector",
+    description: "MariaDB with built-in vector search for AI search, recommendations and RAG",
   },
   mongodb: {
     name: "MongoDB",

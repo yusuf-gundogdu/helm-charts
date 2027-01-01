@@ -107,6 +107,8 @@ Below is a list of available charts along with their links:
 | **MySQL**            | [helm.zop.dev/mysql](https://helm.zop.dev/src/readme.html?id=mysql)                       | ✅           |
 | **PostgreSQL**       | [helm.zop.dev/postgres](https://helm.zop.dev/src/readme.html?id=postgres)                 | ✅           |
 | **MariaDB**          | [helm.zop.dev/mariadb](https://helm.zop.dev/src/readme.html?id=mariadb)                   | ✅           |
+| **MariaDB DuckDB**   | [helm.zop.dev/mariadb-duckdb](https://helm.zop.dev/src/readme.html?id=mariadb-duckdb)     | ✅           |
+| **MariaDB Vector**   | [helm.zop.dev/mariadb-vector](https://helm.zop.dev/src/readme.html?id=mariadb-vector)     | ✅           |
 | **Redis**            | [helm.zop.dev/redis](https://helm.zop.dev/src/readme.html?id=redis)                       | ✅           |
 | **SurrealDB**        | [helm.zop.dev/surrealdb](https://helm.zop.dev/src/readme.html?id=surrealdb)               |             |
 | **Dgraph**           | [helm.zop.dev/dgraph](https://helm.zop.dev/src/readme.html?id=dgraph)                     |             |
@@ -133,6 +135,7 @@ Below is a list of available charts along with their links:
 | **HolmesGPT** | [helm.zop.dev/holmesgpt](https://helm.zop.dev/src/readme.html?id=holmesgpt) | <a href="https://zop.dev/zopday/app/deploy?install=holmesgpt"><img src="https://zop.dev/deploytozopday-inkhard.svg" alt="Deploy to Zopday" height="28"></a> |
 | **JupyterHub** | [helm.zop.dev/jupyterhub](https://helm.zop.dev/src/readme.html?id=jupyterhub) | <a href="https://zop.dev/zopday/app/deploy?install=jupyterhub"><img src="https://zop.dev/deploytozopday-inkhard.svg" alt="Deploy to Zopday" height="28"></a> |
 | **LibreDB Studio** | [helm.zop.dev/libredb-studio](https://helm.zop.dev/src/readme.html?id=libredb-studio) | <a href="https://zop.dev/zopday/app/deploy?install=libredb-studio"><img src="https://zop.dev/deploytozopday-inkhard.svg" alt="Deploy to Zopday" height="28"></a> |
+| **listmonk** | [helm.zop.dev/listmonk](https://helm.zop.dev/src/readme.html?id=listmonk) | <a href="https://zop.dev/zopday/app/deploy?install=listmonk"><img src="https://zop.dev/deploytozopday-inkhard.svg" alt="Deploy to Zopday" height="28"></a> |
 | **LiteLLM** | [helm.zop.dev/litellm](https://helm.zop.dev/src/readme.html?id=litellm) | <a href="https://zop.dev/zopday/app/deploy?install=litellm"><img src="https://zop.dev/deploytozopday-inkhard.svg" alt="Deploy to Zopday" height="28"></a> |
 | **LocalAI** | [helm.zop.dev/localai](https://helm.zop.dev/src/readme.html?id=localai) | <a href="https://zop.dev/zopday/app/deploy?install=localai"><img src="https://zop.dev/deploytozopday-inkhard.svg" alt="Deploy to Zopday" height="28"></a> |
 | **Outline** | [helm.zop.dev/outline](https://helm.zop.dev/src/readme.html?id=outline) | <a href="https://zop.dev/zopday/app/deploy?install=outline"><img src="https://zop.dev/deploytozopday-inkhard.svg" alt="Deploy to Zopday" height="28"></a> |
